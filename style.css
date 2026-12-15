@@ -111,3 +111,8 @@ nav.sections a { white-space: normal; text-align: center; }
 
 /* Portrait photos inside lead/story keep natural ratio (2026-12-15 Terri Turner chop fix, applied all papers). */
 .lead figure[style] img, article.story figure[style] img { aspect-ratio: auto; object-fit: contain; height: auto; }
+
+/* No chopped images (2026-12-15 visual check): story/wide frames letterbox instead of cover-cropping album art and photos. */
+article.story figure img { object-fit: contain; background: #111; }
+figure.wide img { object-fit: contain; background: #111; }
+figure.section-photo img { object-fit: contain; background: #111; }
