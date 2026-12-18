@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400"><rect width="1000" height="400" fill="#101018"/><text x="40" y="52" font-family="Arial" font-size="30" font-weight="bold" fill="#f5f0e6">Firmware week: new blocks, counted</text>
+<g font-family="Arial" font-size="20" fill="#e8e4da">
+<text x="40" y="125">Darkglass Anagram 1.21</text><rect x="370" y="102" width="500" height="30" fill="#e11d48"/><text x="885" y="125">25</text>
+<text x="40" y="195">Neural DSP CorOS 4.2.0</text><rect x="370" y="172" width="360" height="30" fill="#f59e0b"/><text x="745" y="195">18</text>
+<text x="40" y="265">Line 6 Helix Stadium 1.5</text><rect x="370" y="242" width="140" height="30" fill="#38bdf8"/><text x="525" y="265">7</text>
+<text x="40" y="345" font-size="16" fill="#a8a29e">Guitar amp/pedal blocks (Anagram), virtual devices (CorOS), amp channels + cabs + effects (Stadium). Manufacturer counts checked December 18, 2026.</text></g></svg>
